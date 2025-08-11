@@ -1,0 +1,24 @@
+{
+  "name": "Dog Daycare Next.js Development",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:18",
+  
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Next.js App",
+      "onAutoForward": "openBrowser"
+    }
+  },
+
+  "postCreateCommand": "npm install -g npm@latest",
+  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bradlc.vscode-tailwindcss",
+        "ms-vscode.vscode-typescript-next", 
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
